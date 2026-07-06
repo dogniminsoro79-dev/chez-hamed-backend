@@ -1,0 +1,21 @@
+{
+  "name": "chez-hamed-backend",
+  "version": "1.0.0",
+  "description": "Backend pour Chez Hamed Manager : synchronisation des données + notifications push réelles (même app fermée)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "gen-vapid": "node generate-vapid.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "lowdb": "^1.0.0",
+    "web-push": "^3.6.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
